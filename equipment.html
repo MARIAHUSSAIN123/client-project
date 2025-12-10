@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <script src="https://cdn.tailwindcss.com"></script>
+   <link rel="stylesheet" href="equip.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.css" rel="stylesheet" />
+   <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+
+
+
+
+
+    <title>equipment</title>
+</head>
+<body>
+
+<!-- HERO SECTION -->
+
+
+ <!-- HERO SECTION -->
+<nav class="w-full bg-[#062A27] mt-0">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 h-16">
+
+    <!-- LEFT LOGO + DESKTOP MENU -->
+    <div class="flex items-center gap-6">
+
+      <!-- Logo -->
+      <img src="./assets/683dc6a2d457096fc98c2069_Logo (6).svg" class="h-9 w-auto" />
+
+      <!-- Desktop Menu -->
+      <ul class="hidden md:flex items-center space-x-6 text-white font-medium">
+
+        <li><a href="./index.html" class="hover:text-[#C3D5C3]">Home</a></li>
+        <li><a href="./about.html" class="hover:text-[#C3D5C3]">About</a></li>
+        <li><a href="./lender.html" class="hover:text-[#C3D5C3]">Lender’s portal</a></li>
+        <li><a href="contact.html" class="hover:text-[#C3D5C3]">Contact</a></li>
+
+        <!-- DESKTOP DROPDOWN -->
+       <!-- DESKTOP DROPDOWN -->
+<li class="relative">
+  <button id="desktopDropBtn"
+          class="flex items-center text-white hover:text-[#C3D5C3] transition">
+    Types of Funding
+    <svg class="w-4 h-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9 6 6 6-6"/>
+    </svg>
+  </button>
+
+  <!-- BIG CARD DROPDOWN -->
+  <div id="desktopDropMenu"
+       class="hidden absolute top-10 left-0 bg-white rounded-lg shadow-xl w-80 py-6 px-6 z-50">
+
+      <h3 class="text-gray-800 font-semibold text-sm tracking-wide mb-4">
+        TYPES OF FUNDING
+      </h3>
+
+      <ul class="space-y-3 text-gray-700">
+
+       <a href="./equipment.html"> <li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Healthcare Equipment Financing
+        </li></a>
+
+        <a href="./practise.html"><li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Practice Expansion Loans
+        </li></a>
+
+        <a href="./capital.html"><li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Working Capital Solutions
+        </li></a>
+
+        <a href="./fund.html"><li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Practice Acquisition Funding
+        </li></a>
+
+      </ul>
+
+  </div>
+</li>
+
+
+      </ul>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="flex items-center gap-4">
+
+      <!-- Apply button (desktop) -->
+      <a href="#" class="hidden md:inline-block bg-[#064e3b] text-white px-5 py-2 rounded-full text-sm font-medium shadow-sm hover:bg-white hover:text-[#064e3b]">
+        Apply For Funding
+      </a>
+
+      <!-- Mobile Menu Button -->
+      <button id="menuBtn" class="md:hidden text-white text-3xl">☰</button>
+    </div>
+  </div>
+
+  <!-- MOBILE MENU -->
+  <div id="mobileMenu" class="hidden md:hidden bg-[#052825] px-6 py-4 text-white space-y-4">
+
+    <a href="#" class="block">Home</a>
+    <a href="#" class="block">About</a>
+    <a href="#" class="block">Lender’s portal</a>
+    <a href="#" class="block">Contact</a>
+
+    <!-- MOBILE DROPDOWN -->
+   <!-- MOBILE DROPDOWN -->
+<div>
+  <button id="mobileDropBtn" class="flex items-center">
+    Types of Funding
+    <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-width="2" d="m6 9 6 6 6-6" />
+    </svg>
+  </button>
+
+  <div id="mobileDropMenu"
+       class="hidden bg-white text-black rounded-lg shadow-lg w-full p-4 mt-3">
+
+      <h3 class="text-gray-800 font-semibold text-sm tracking-wide mb-4">
+        TYPES OF FUNDING
+      </h3>
+
+      <ul class="space-y-3 text-gray-700">
+
+        <li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Healthcare Equipment Financing
+        </li>
+
+        <li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Practice Expansion Loans
+        </li>
+
+        <li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Working Capital Solutions
+        </li>
+
+        <li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Practice Acquisition Funding
+        </li>
+
+      </ul>
+
+  </div>
+</div>
+
+
+    <a href="#" class="block bg-white text-[#052825] px-4 py-2 rounded-full text-sm font-semibold shadow-sm">
+      Apply For Funding
+    </a>
+
+  </div>
+</nav>
+<section data-aos="fade-up" class="relative w-full h-[650px] overflow-hidden">
+
+  <!-- Background Image -->
+  <img src="./assets/equip.jpg"
+       class="absolute inset-0 w-full h-full object-cover" />
+
+  <!-- Right-bottom overlay box -->
+  <div class="absolute right-0 bottom-0
+              w-full md:w-[50%] 
+              bg-[#0C241C]/75 backdrop-blur-sm
+              p-6 md:p-8          
+              text-white
+              h-auto">              <!-- HEIGHT auto -->
+
+    <!-- Heading -->
+    <h1 class="text-3xl md:text-4xl font-extrabold leading-snug mb-3">
+      Healthcare Equipment <br />
+      Financing for Women-Owned <br />
+      Clinics
+    </h1>
+
+    <!-- Paragraph -->
+    <p class="text-sm md:text-base leading-relaxed opacity-90 mb-5">
+      Running a clinic often means investing in equipment. Dental chairs,
+      diagnostic machines, laser devices, or rehab tools. These purchases 
+      are essential for patient care and business growth, but the upfront 
+      cost can be overwhelming. That’s where equipment financing comes in.
+    </p>
+
+    <!-- Button -->
+ <button class="group bg-white text-black font-medium 
+               py-2.5 px-7 rounded-full 
+               shadow-md border border-black/10
+               text-sm md:text-base flex items-center gap-2
+               transition-all duration-300
+               hover:bg-gray-100 hover:scale-[1.03] hover:shadow-lg">
+
+  <span class="transition-all duration-300 group-hover:translate-x-1">
+    Get Equipment Funding Now
+  </span>
+
+  <span class="transition-all duration-300 group-hover:translate-x-1">
+    →
+  </span>
+
+</button>
+
+
+
+  </div>
+
+</section>
+<section data-aos="fade-left" class="w-full py-20 px-6 md:px-20 text-[#0C241C] font-serif">
+
+  <!-- Heading 1 -->
+  <h1 class="text-4xl md:text-5xl font-bold mb-6">
+    What Is Equipment Financing?
+  </h1>
+
+  <!-- Paragraphs -->
+  <p class="max-w-4xl text-lg leading-relaxed mb-6">
+    Equipment financing is a way to acquire medical or business equipment without paying the full price upfront.
+    Instead, you borrow money or lease the equipment and pay it off over time, while generating revenue from its use.
+  </p>
+
+  <p class="max-w-4xl text-lg leading-relaxed mb-16">
+    Think of it as letting your new equipment “pay for itself” while you spread costs into manageable payments.
+  </p>
+
+  <!-- Heading 2 -->
+  <h1 class="text-4xl md:text-5xl font-bold mb-12">
+    What Types of Equipment Financing Exist?
+  </h1>
+
+  <!-- 2 Column Layout -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+
+    <!-- LEFT column -->
+    <div>
+      <h2 class="text-xl font-semibold mb-3">1. Equipment Loans</h2>
+
+      <ul class="list-disc ml-6 space-y-1 text-lg leading-relaxed">
+        <li>You borrow money from a lender to purchase the equipment.</li>
+        <li>You own the equipment from day one.</li>
+        <li>You repay in installments (plus interest).</li>
+      </ul>
+
+      <h2 class="text-xl font-semibold mt-10 mb-3">
+        3. Lease-to-Own (a.k.a. $1 Buyout Lease)
+      </h2>
+
+      <ul class="list-disc ml-6 space-y-1 text-lg leading-relaxed">
+        <li>Hybrid model. You lease equipment but with the intention of owning it at the end.</li>
+        <li>Often structured so you pay a symbolic amount (like $1) to transfer ownership.</li>
+      </ul>
+    </div>
+
+    <!-- RIGHT column -->
+    <div>
+      <h2 class="text-xl font-semibold mb-3">2. Equipment Leasing</h2>
+
+      <ul class="list-disc ml-6 space-y-1 text-lg leading-relaxed">
+        <li>Similar to renting. You pay to use the equipment for a set term.</li>
+        <li>At the end, you may return it, renew the lease, or buy it at fair market value.</li>
+        <li>Lower upfront cost, but long-term cost may be higher.</li>
+      </ul>
+
+      <h2 class="text-xl font-semibold mt-10 mb-3">4. Vendor Financing</h2>
+
+      <ul class="list-disc ml-6 space-y-1 text-lg leading-relaxed">
+        <li>Sometimes, equipment suppliers offer direct financing.</li>
+        <li>Convenient, but it’s worth comparing rates with independent lenders.</li>
+      </ul>
+    </div>
+
+  </div>
+
+</section>
+<section data-aos="fade-right" class="w-full py-20 px-6 md:px-20 text-[#0C241C] font-serif bg-[#F3EFEA]">
+
+  <!-- Main Heading -->
+  <h1 class="text-4xl md:text-5xl font-bold mb-10">
+    Common Types of Equipment Loans
+  </h1>
+
+  <!-- Small intro text -->
+  <p class="text-lg leading-relaxed mb-12">
+    Here are two typical examples:
+  </p>
+
+  <!-- Traditional Term Loan -->
+  <h2 class="text-2xl md:text-3xl font-semibold mb-4">
+    Traditional Term Loan
+  </h2>
+
+  <ul class="list-disc ml-6 space-y-1 text-lg leading-relaxed mb-12">
+    <li>A dental clinic buys a new $80,000 digital imaging system.</li>
+    <li>Lender provides a 5-year loan at 8% interest.</li>
+    <li>Monthly payments are about $1,620.</li>
+    <li>Clinic owns the system immediately.</li>
+  </ul>
+
+  <!-- Lease-to-Own Agreement -->
+  <h2 class="text-2xl md:text-3xl font-semibold mb-4">
+    Lease-to-Own Agreement
+  </h2>
+
+  <ul class="list-disc ml-6 space-y-1 text-lg leading-relaxed">
+    <li>A med spa needs a $50,000 laser device.</li>
+    <li>Clinic chooses a 3-year lease-to-own plan.</li>
+    <li>Monthly payments: $1,500.</li>
+    <li>
+      At the end of 36 months, the clinic pays $1 to own the equipment outright.
+    </li>
+  </ul>
+
+</section>
+<section data-aos="fade-left" class="w-full py-16 px-6 md:px-20 text-[#0C241C] font-serif flex flex-col items-center">
+
+  <!-- Heading -->
+  <h1 class="text-4xl md:text-6xl font-bold mb-10 ">
+    Advantages of Equipment Financing
+  </h1>
+
+  <!-- Bullet List -->
+  <ul class="list-disc ml-6 space-y-2 text-lg leading-relaxed ">
+
+    <li>
+      <span class="font-semibold">Preserve Cash Flow</span>
+      – Spread costs into predictable payments.
+    </li>
+
+    <li>
+      <span class="font-semibold">Access to Technology</span>
+      – Upgrade equipment without large upfront cash.
+    </li>
+
+    <li>
+      <span class="font-semibold">Tax Benefits</span>
+      – Many equipment purchases are eligible for tax deductions.
+    </li>
+
+    <li>
+      <span class="font-semibold">Flexible Options</span>
+      – Choose loan, lease, or vendor financing depending on your needs.
+    </li>
+
+  </ul>
+
+</section>
+<section data-aos="fade-up" class="w-full py-20 px-6 md:px-20 text-[#0C241C] font-serif flex flex-col items-center">
+
+  <!-- Heading -->
+  <h1 class="text-4xl md:text-6xl font-bold text-center mb-14">
+    Things to watch out for
+  </h1>
+
+  <!-- Grid -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-4xl w-full">
+
+    <!-- Card 1 -->
+    <div class="bg-[#033024] text-white p-10 text-center border border-white/20">
+      <h2 class="text-2xl md:text-3xl font-bold mb-2 leading-snug">
+        Interest rate <br /> & Fees
+      </h2>
+      <p class="text-base opacity-90">Always compare offers.</p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-[#033024] text-white p-10 text-center border border-white/20">
+      <h2 class="text-2xl md:text-3xl font-bold mb-2 leading-snug">
+        Early Payoff <br /> Terms
+      </h2>
+      <p class="text-base opacity-90">
+        Some lenders allow discounts; others don’t.
+      </p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-[#033024] text-white p-10 text-center border border-white/20">
+      <h2 class="text-2xl md:text-3xl font-bold mb-2 leading-snug">
+        Total Cost of <br /> Ownership
+      </h2>
+      <p class="text-base opacity-90">
+        Leasing can be more expensive long-term.
+      </p>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="bg-[#033024] text-white p-10 text-center border border-white/20">
+      <h2 class="text-2xl md:text-3xl font-bold mb-2 leading-snug">
+        Hidden <br /> Charges
+      </h2>
+      <p class="text-base opacity-90">
+        Ask about insurance, delivery, or documentation fees.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<section data-aos="zoom-in" class="w-full py-20 px-6 md:px-20 text-[#0C241C] font-serif flex flex-col items-center">
+
+  <!-- Small line -->
+  <div class="w-16 h-[2px] bg-[#0C241C] mb-4"></div>
+
+  <!-- Heading -->
+  <h1 class="text-4xl md:text-5xl font-bold text-center mb-16">
+    The Lyyvora <br /> Difference
+  </h1>
+
+  <!-- Grid -->
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl w-full">
+
+    <!-- CARD 1 -->
+    <div class="bg-white border border-[#E5E5E5] px-10 py-14 shadow-sm">
+      <h2 class="text-3xl font-bold mb-6">01</h2>
+
+      <h3 class="text-xl font-semibold mb-3">
+        One application → multiple offers
+      </h3>
+
+      <p class="text-sm leading-relaxed opacity-90 mb-8">
+       Compare terms from vetted lenders who understand healthcare
+      </p>
+
+      <div class="w-10 h-[2px] bg-[#0C241C]"></div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="bg-white border border-[#E5E5E5] px-10 py-14 shadow-sm">
+      <h2 class="text-3xl font-bold mb-6">02</h2>
+
+      <h3 class="text-xl font-semibold mb-3">
+        Fast decisions
+      </h3>
+
+      <p class="text-sm leading-relaxed opacity-90 mb-8">
+      Streamlined intake, clear next steps, and proactive updates
+      </p>
+
+      <div class="w-10 h-[2px] bg-[#0C241C]"></div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="bg-white border border-[#E5E5E5] px-10 py-14 shadow-sm">
+      <h2 class="text-3xl font-bold mb-6">03</h2>
+
+      <h3 class="text-xl font-semibold mb-3">
+        Transparent terms
+      </h3>
+
+      <p class="text-sm leading-relaxed opacity-90 mb-8">
+      No surprise fees. We explain rates, terms, and total cost clearly.</p>
+
+      <div class="w-10 h-[2px] bg-[#0C241C]"></div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="bg-white border border-[#E5E5E5] px-10 py-14 shadow-sm">
+      <h2 class="text-3xl font-bold mb-6">04</h2>
+
+      <h3 class="text-xl font-semibold mb-3">
+        Human + data
+      </h3>
+
+      <p class="text-sm leading-relaxed opacity-90 mb-8">
+      We combine revenue insights with real people who know clinics.</p>
+      </p>
+
+      <div class="w-10 h-[2px] bg-[#0C241C]"></div>
+    </div>
+
+    <!-- CARD 5 -->
+    <div class="bg-white border border-[#E5E5E5] px-10 py-14 shadow-sm">
+      <h2 class="text-3xl font-bold mb-6">05</h2>
+
+      <h3 class="text-xl font-semibold mb-3">
+        Tailored to healthcare
+      </h3>
+
+      <p class="text-sm leading-relaxed opacity-90 mb-8">
+ Our lending partners specialize in medical, dental, and wellness practices so approvals are based on real clinic performance, not generic retail benchmarks.
+      </p>
+
+      <div class="w-10 h-[2px] bg-[#0C241C]"></div>
+    </div>
+
+    <!-- CARD 6 -->
+    <div class="bg-white border border-[#E5E5E5] px-10 py-14 shadow-sm">
+      <h2 class="text-3xl font-bold mb-6">06</h2>
+
+      <h3 class="text-xl font-semibold mb-3">
+        Support beyond funding
+      </h3>
+
+      <p class="text-sm leading-relaxed opacity-90 mb-8">
+    From top-up financing to planning your next expansion, we’re your long-term partner, not just a one-time application.
+      </p>
+
+      <div class="w-10 h-[2px] bg-[#0C241C]"></div>
+    </div>
+
+  </div>
+
+</section>
+
+<section data-aos="fade-up" class="faq-section fade-left">
+  <h2 class="faq-title">Frequently Asked Questions</h2>
+
+  <div class="faq-item fade-right">
+    <div class="faq-question">
+      <span>01 Is Lyvvora a lender or a bank?</span>
+      <span class="arrow">→</span>
+    </div>
+    <div class="faq-answer fade-up">
+      Lyvvora is a Lending-as-a-Service platform. We connect your clinic with multiple vetted lenders ready to fund businesses like yours.
+    </div>
+  </div>
+
+  <div class="faq-item fade-right">
+    <div class="faq-question">
+      <span>02 What do I need to apply?</span>
+      <span class="arrow">→</span>
+    </div>
+    <div class="faq-answer fade-up">
+      Basic clinic info and your monthly revenue data. You can connect bank/POS OR upload financial documents manually.
+    </div>
+  </div>
+
+  <div class="faq-item fade-right">
+    <div class="faq-question">
+      <span>03 What kinds of clinics do you work with?</span>
+      <span class="arrow">→</span>
+    </div>
+    <div class="faq-answer">
+      We support chiropractors, dental clinics, med spas, therapists & more — typically earning $15K+/month.
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">
+      <span>04 Does Lyvvora charge any fees?</span>
+      <span class="arrow">→</span>
+    </div>
+    <div class="faq-answer">
+      No upfront fees. Lyvvora earns when a match results in funding. You stay in control.
+    </div>
+  </div>
+</section>
+
+<section data-aos="fade-up" class="w-full py-20 px-6 text-[#0C241C] font-serif flex flex-col items-center">
+
+  <!-- Top Line -->
+  <div class="w-14 h-[2px] bg-[#0C241C] mb-4"></div>
+
+  <!-- Heading -->
+  <h1 class="text-3xl md:text-4xl font-bold mb-6 text-center">
+    Need more help?
+  </h1>
+
+  <!-- FAQ Link -->
+  <a href="#" class="underline text-sm md:text-base mb-4">
+    Check our FAQ page
+  </a>
+
+  <!-- Description -->
+  <p class="text-center max-w-2xl text-sm leading-relaxed opacity-90 mb-12">
+    Or send us your question about healthcare financing. We’ll respond with plain-English guidance <br />
+    so you can decide with confidence.
+  </p>
+
+  <!-- Contact Row -->
+  <div class="flex flex-col md:flex-row md:justify-between w-full max-w-4xl text-sm md:text-base">
+
+    <!-- Phone -->
+    <p class="mb-4 md:mb-0">
+      <span class="font-semibold">Phone:</span> &nbsp; (587) 439 - 8450
+    </p>
+
+    <!-- Email -->
+    <p>
+      <span class="font-semibold">Email:</span> &nbsp; saqeel@lyyvora.com
+    </p>
+
+  </div>
+
+</section>
+ <footer data-aos="fade-up" class="lv-footer">
+  <div class="lv-container">
+
+    <!-- TOP SECTION -->
+    <div class="lv-top">
+      <div class="lv-logo-block">
+        <h2 class="lv-logo">Lyvvora</h2>
+        <p class="lv-logo-text">
+          Where your clinic’s success drives<br>
+          better funding.
+        </p>
+      </div>
+
+      <div class="lv-top-links">
+        <a href="#">Early Access for Clinics ↗</a>
+        <a href="#">Contact sales executive ↗</a>
+      </div>
+    </div>
+
+    <hr class="lv-line">
+
+    <!-- MIDDLE -->
+    <div class="lv-middle">
+      <div class="lv-col">
+        <h4>PAGES</h4>
+        <a href="#">Home</a>
+        <a href="#">Lender's portal</a>
+        <a href="#">About</a>
+        <a href="#">FAQ</a>
+        <a href="#">Contact</a>
+      </div>
+
+      <div class="lv-col">
+        <h4>LEGAL NOTICE</h4>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Commercial-Loan Brokerage Disclosure</a>
+      </div>
+    </div>
+
+    <hr class="lv-line">
+
+    <!-- COPYRIGHT -->
+    <p class="lv-copy">
+      Copyright © 2025 Lyvvora 17095937 Canada Inc. All rights reserved. / Tous droits réservés.
+    </p>
+
+  </div>
+</footer>
+
+
+
+  
+   
+
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.js"></script>
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script src="equip.js"></script>
+</body>
+</html>

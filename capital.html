@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <script src="https://cdn.tailwindcss.com"></script>
+   <link rel="stylesheet" href="capital.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.css" rel="stylesheet" />
+   <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+
+
+
+
+
+    <title>captial</title>
+</head>
+<body>
+
+<!-- HERO SECTION -->
+
+
+ <!-- HERO SECTION -->
+<nav data-aos="fade-up" class="w-full bg-[#062A27] mt-0">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 h-16">
+
+    <!-- LEFT LOGO + DESKTOP MENU -->
+    <div class="flex items-center gap-6">
+
+      <!-- Logo -->
+      <img src="./assets/683dc6a2d457096fc98c2069_Logo (6).svg" class="h-9 w-auto" />
+
+      <!-- Desktop Menu -->
+      <ul class="hidden md:flex items-center space-x-6 text-white font-medium">
+
+        <li><a href="./index.html" class="hover:text-[#C3D5C3]">Home</a></li>
+        <li><a href="./about.html" class="hover:text-[#C3D5C3]">About</a></li>
+        <li><a href="./lender.html" class="hover:text-[#C3D5C3]">Lender’s portal</a></li>
+        <li><a href="contact.html" class="hover:text-[#C3D5C3]">Contact</a></li>
+
+        <!-- DESKTOP DROPDOWN -->
+       <!-- DESKTOP DROPDOWN -->
+<li class="relative">
+  <button id="desktopDropBtn"
+          class="flex items-center text-white hover:text-[#C3D5C3] transition">
+    Types of Funding
+    <svg class="w-4 h-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9 6 6 6-6"/>
+    </svg>
+  </button>
+
+  <!-- BIG CARD DROPDOWN -->
+  <div id="desktopDropMenu"
+       class="hidden absolute top-10 left-0 bg-white rounded-lg shadow-xl w-80 py-6 px-6 z-50">
+
+      <h3 class="text-gray-800 font-semibold text-sm tracking-wide mb-4">
+        TYPES OF FUNDING
+      </h3>
+
+      <ul class="space-y-3 text-gray-700">
+
+       <a href="./equipment.html"> <li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Healthcare Equipment Financing
+        </li></a>
+
+        <a href="./practise.html"><li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Practice Expansion Loans
+        </li></a>
+
+       <a href="./capital.html"><li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Working Capital Solutions
+        </li></a>
+
+      <a href="./fund.html"><li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Practice Acquisition Funding
+        </li></a>
+
+      </ul>
+
+  </div>
+</li>
+
+
+      </ul>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="flex items-center gap-4">
+
+      <!-- Apply button (desktop) -->
+      <a href="#" class="hidden md:inline-block bg-[#064e3b] text-white px-5 py-2 rounded-full text-sm font-medium shadow-sm hover:bg-white hover:text-[#064e3b]">
+        Apply For Funding
+      </a>
+
+      <!-- Mobile Menu Button -->
+      <button id="menuBtn" class="md:hidden text-white text-3xl">☰</button>
+    </div>
+  </div>
+
+  <!-- MOBILE MENU -->
+  <div id="mobileMenu" class="hidden md:hidden bg-[#052825] px-6 py-4 text-white space-y-4">
+
+    <a href="#" class="block">Home</a>
+    <a href="#" class="block">About</a>
+    <a href="#" class="block">Lender’s portal</a>
+    <a href="#" class="block">Contact</a>
+
+    <!-- MOBILE DROPDOWN -->
+   <!-- MOBILE DROPDOWN -->
+<div>
+  <button id="mobileDropBtn" class="flex items-center">
+    Types of Funding
+    <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-width="2" d="m6 9 6 6 6-6" />
+    </svg>
+  </button>
+
+  <div id="mobileDropMenu"
+       class="hidden bg-white text-black rounded-lg shadow-lg w-full p-4 mt-3">
+
+      <h3 class="text-gray-800 font-semibold text-sm tracking-wide mb-4">
+        TYPES OF FUNDING
+      </h3>
+
+      <ul class="space-y-3 text-gray-700">
+
+        <li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Healthcare Equipment Financing
+        </li>
+
+        <li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Practice Expansion Loans
+        </li>
+
+        <li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Working Capital Solutions
+        </li>
+
+        <li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Practice Acquisition Funding
+        </li>
+
+      </ul>
+
+  </div>
+</div>
+
+
+    <a href="#" class="block bg-white text-[#052825] px-4 py-2 rounded-full text-sm font-semibold shadow-sm">
+      Apply For Funding
+    </a>
+
+  </div>
+</nav>
+
+<section data-aos="fade-left" class="wc-hero">
+
+  <!-- Background -->
+  <img src="./assets/capital.jpg" class="wc-bg" />
+
+  <!-- Content Box -->
+  <div class="wc-box">
+    <h1>Working Capital Solutions</h1>
+
+    <h2>Bridge the Cash Flow Gap in Your Healthcare Practice</h2>
+
+    <p>
+      Get the working capital you need to keep your clinic running smoothly
+      while waiting for insurance payments and patient collections.
+    </p>
+
+    <button class="wc-btn">
+      Apply Now →
+    </button>
+  </div>
+
+</section>
+<div data-aos="fade-up" class="section-container">
+
+  <h2 class="section-title">Warning Signs You Need Working Capital</h2>
+  <p class="section-subtext">
+    Is your clinic showing these red flags? It may be time to consider working capital solutions:
+  </p>
+
+  <div data-aos="fade-right" class="card-wrapper">
+
+    <!-- CARD 1 -->
+    <div data-aos="fade-left" class="card-box">
+      <h3>1. Financial Stress Indicators:</h3>
+      <img src="assets/financial stress.svg" alt="HR Icon">
+      <ul>
+        <li>Struggling to meet bi-weekly or monthly payroll deadlines</li>
+        <li>Delaying payments to medical suppliers and vendors</li>
+        <li>Unable to maintain adequate inventory of essential supplies</li>
+        <li>Borrowing from personal funds to cover business expenses</li>
+      </ul>
+    </div>
+
+    <!-- CARD 2 -->
+    <div data-aos="fade-left" class="card-box">
+      <h3>2. Operational Impact:</h3>
+      <img src="assets/operational impact.svg" alt="Gear Icon">
+      <ul>
+        <li>Turning away patients due to equipment maintenance issues</li>
+        <li>Postponing equipment upgrades or replacements</li>
+        <li>Reducing staff hours or freezing hiring plans</li>
+        <li>Missing opportunities to expand services or locations</li>
+      </ul>
+    </div>
+
+    <!-- CARD 3 -->
+    <div data-aos="fade-left" class="card-box">
+      <h3>3. Growth Limitations:</h3>
+      <img src="assets/growth limitation.svg" alt="Money Icon">
+      <ul>
+        <li>Unable to invest in new technology or treatment options</li>
+        <li>Missing chances to hire additional specialists</li>
+        <li>Referral partnerships declining due to capacity issues</li>
+        <li>Patients shifting to competitors with better facilities</li>
+      </ul>
+    </div>
+
+  </div>
+
+</div>
+
+
+
+
+<section data-aos="zoom-in" class="wc-section">
+  <h2>Working Capital Solutions for Healthcare</h2>
+
+  <div class="wc-list">
+    <div class="wc-item">
+      <span class="num">1.</span>
+      <p><strong>Medical Receivables Financing</strong><br>
+      Convert your outstanding insurance claims and patient receivables into immediate cash.  
+      This solution allows you to access up to 90% of your accounts receivable value while waiting for payments.</p>
+    </div>
+
+    <div class="wc-item">
+      <span class="num">2.</span>
+      <p><strong>Healthcare Lines of Credit</strong><br>
+      Flexible credit lines specifically designed for medical practices. Access funds as needed for
+      operational expenses, equipment purchases, or unexpected costs.</p>
+    </div>
+
+    <div class="wc-item">
+      <span class="num">3.</span>
+      <p><strong>Equipment Financing</strong><br>
+      Dedicated financing for medical equipment purchases without tying up your operating capital.  
+      Preserve cash flow while acquiring essential diagnostic and treatment equipment.</p>
+    </div>
+
+    <div class="wc-item">
+      <span class="num">4.</span>
+      <p><strong>Revenue-Based Financing</strong><br>
+      Get funding based on your practice's monthly revenue with flexible repayment terms that align with
+      your cash flow patterns.</p>
+    </div>
+
+    <div class="wc-item">
+      <span class="num">5.</span>
+      <p><strong>SBA Healthcare Loans</strong><br>
+      Government-backed loans with favorable terms for healthcare practices looking to expand, relocate,
+      or make significant investments.</p>
+    </div>
+  </div>
+</section>
+
+<section data-aos="fade-up" class="benefits-section">
+  <div class="benefits-container">
+
+    <!-- LEFT IMAGE -->
+    <div data-aos="zoom-in" class="benefits-image">
+      <img src="assets/2 women.jpg" alt="">
+    </div>
+
+    <!-- RIGHT TEXT CONTENT -->
+    <div data-aos="fade-left" class="benefits-content">
+
+      <h1>Benefits of Adequate<br>Working Capital</h1>
+
+      <div class="benefits-grid">
+
+        <!-- 1 -->
+        <div class="benefit-box">
+          <h2>Improved Patient Care</h2>
+          <ul>
+            <li>Maintain fully stocked medical supplies and medications</li>
+            <li>Invest in modern diagnostic equipment and technology</li>
+            <li>Reduce patient wait times through efficient operations</li>
+            <li>Hire qualified medical professionals and support staff</li>
+          </ul>
+        </div>
+
+        <!-- 2 -->
+        <div class="benefit-box">
+          <h2>Business Growth Opportunities</h2>
+          <ul>
+            <li>Expand service offerings to meet patient demand</li>
+            <li>Open additional locations or satellite clinics</li>
+            <li>Partner with specialists and referral networks</li>
+            <li>Invest in marketing and patient acquisition</li>
+          </ul>
+        </div>
+
+        <!-- 3 -->
+        <div class="benefit-box">
+          <h2>Financial Stability</h2>
+          <ul>
+            <li>Meet all financial obligations on time</li>
+            <li>Build strong relationships with suppliers and vendors</li>
+            <li>Maintain excellent credit ratings</li>
+            <li>Create emergency reserves for unexpected expenses</li>
+          </ul>
+        </div>
+
+        <!-- 4 -->
+        <div class="benefit-box">
+          <h2>Optimized Processes</h2>
+          <ul>
+            <li>Implement advanced practice management systems</li>
+            <li>Streamline billing and collections processes</li>
+            <li>Invest in staff training and development</li>
+            <li>Maintain compliance with healthcare regulations</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- SECTION WRAPPER -->
+<section data-aos="fade-up" class="w-full bg-white py-16 px-6 md:px-20">
+  
+  <!-- TOP HEADING -->
+  <h2 class="text-xl md:text-2xl font-semibold text-[#0b3b2e] mb-8">
+    The Power of Adequate Working Capital
+  </h2>
+
+  <!-- LIST CONTENT -->
+  <div class="text-[#0b3b2e] space-y-5 leading-relaxed">
+
+    <div>
+      <p class="font-semibold">1. Financial Stability Statistics</p>
+      <p>
+        Healthcare expenses continue to grow significantly, with total hospital expense growing 
+        <span class="font-semibold">5.4% in 2024</span>, outpacing overall inflation of 
+        <span class="font-semibold">2.9%*</span>
+      </p>
+    </div>
+
+    <div>
+      <p class="font-semibold">2. Staff and Patient Care Connection</p>
+      <p>
+        Studies show positive associations between employee satisfaction and patient experience, 
+        with poor clinician well-being associated with more medical errors*
+      </p>
+    </div>
+
+    <div>
+      <p class="font-semibold">3. Growth and Investment Needs</p>
+      <p>
+        The healthcare workforce is rapidly expanding, with nurse practitioners projected to grow 
+        <span class="font-semibold">45% between 2022 and 2032*</span>
+      </p>
+    </div>
+
+    <div>
+      <p class="font-semibold">4. Key Takeaways for Your Practice:</p>
+      <p>
+        Access to capital is crucial not only to healthcare institutions’ future but to the future 
+        shape of the entire healthcare system*
+      </p>
+    </div>
+  </div>
+
+  <!-- DIVIDER -->
+  <div data-aos="fade-up" class="w-full h-px bg-gray-300 my-12"></div>
+
+  <!-- CENTER HEADING -->
+  <h3 class="text-center text-xl md:text-2xl font-semibold text-[#0b3b2e] mb-8">
+    Key Takeaways for Your Practice*:
+  </h3>
+
+  <!-- BULLETS -->
+  <div data-aos="fade-up" class="flex justify-center">
+    <ul class="text-[#0b3b2e] space-y-3 list-disc list-inside max-w-3xl">
+      <li>Adequate working capital enables timely staff payments, improving employee satisfaction and patient care quality</li>
+      <li>Financial stability allows practices to invest in growth opportunities and new technologies</li>
+      <li>Cash flow management directly impacts operational efficiency and patient experience</li>
+      <li>Strategic financing helps practices navigate the increasing financial pressures in healthcare</li>
+    </ul>
+  </div>
+
+  <!-- SMALL FOOTNOTE -->
+  <p data-aos="fade-up" class="text-center text-xs text-gray-700 mt-12 leading-relaxed">
+    *Sources: American Hospital Association - Cost of Care •<br>
+    National Center for Biotechnology Information - Primary Care Practice Studies •<br>
+    U.S. Department of Health and Human Services - Healthcare Workforce Report •<br>
+    NSCH - Healthcare Workers and Patient Satisfaction •<br>
+    NCBI - For-Profit Enterprises in Health Care
+  </p>
+
+</section>
+
+<section data-aos="fade-left" class="faq-section fade-left">
+  <h2 class="faq-title">Frequently Asked Questions</h2>
+
+  <div class="faq-item fade-right">
+    <div class="faq-question">
+      <span>01 Is Lyvvora a lender or a bank?</span>
+      <span class="arrow">→</span>
+    </div>
+    <div class="faq-answer fade-up">
+      Lyvvora is a Lending-as-a-Service platform. We connect your clinic with multiple vetted lenders ready to fund businesses like yours.
+    </div>
+  </div>
+
+  <div class="faq-item fade-right">
+    <div class="faq-question">
+      <span>02 What do I need to apply?</span>
+      <span class="arrow">→</span>
+    </div>
+    <div class="faq-answer fade-up">
+      Basic clinic info and your monthly revenue data. You can connect bank/POS OR upload financial documents manually.
+    </div>
+  </div>
+
+  <div class="faq-item fade-right">
+    <div class="faq-question">
+      <span>03 What kinds of clinics do you work with?</span>
+      <span class="arrow">→</span>
+    </div>
+    <div class="faq-answer">
+      We support chiropractors, dental clinics, med spas, therapists & more — typically earning $15K+/month.
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">
+      <span>04 Does Lyvvora charge any fees?</span>
+      <span class="arrow">→</span>
+    </div>
+    <div class="faq-answer">
+      No upfront fees. Lyvvora earns when a match results in funding. You stay in control.
+    </div>
+  </div>
+</section>
+
+<section data-aos="fade-up" class="w-full py-20 px-6 text-[#0C241C] font-serif flex flex-col items-center">
+
+  <!-- Top Line -->
+  <div class="w-14 h-[2px] bg-[#0C241C] mb-4"></div>
+
+  <!-- Heading -->
+  <h1 class="text-3xl md:text-4xl font-bold mb-6 text-center">
+    Need more help?
+  </h1>
+
+  <!-- FAQ Link -->
+  <a href="#" class="underline text-sm md:text-base mb-4">
+    Check our FAQ page
+  </a>
+
+  <!-- Description -->
+  <p class="text-center max-w-2xl text-sm leading-relaxed opacity-90 mb-12">
+    Or send us your question about healthcare financing. We’ll respond with plain-English guidance <br />
+    so you can decide with confidence.
+  </p>
+
+  <!-- Contact Row -->
+  <div class="flex flex-col md:flex-row md:justify-between w-full max-w-4xl text-sm md:text-base">
+
+    <!-- Phone -->
+    <p class="mb-4 md:mb-0">
+      <span class="font-semibold">Phone:</span> &nbsp; (587) 439 - 8450
+    </p>
+
+    <!-- Email -->
+    <p>
+      <span class="font-semibold">Email:</span> &nbsp; saqeel@lyyvora.com
+    </p>
+
+  </div>
+
+</section>
+ <footer data-aos="fade-up" class="lv-footer">
+  <div class="lv-container">
+
+    <!-- TOP SECTION -->
+    <div class="lv-top">
+      <div class="lv-logo-block">
+        <h2 class="lv-logo">Lyvvora</h2>
+        <p class="lv-logo-text">
+          Where your clinic’s success drives<br>
+          better funding.
+        </p>
+      </div>
+
+      <div class="lv-top-links">
+        <a href="#">Early Access for Clinics ↗</a>
+        <a href="#">Contact sales executive ↗</a>
+      </div>
+    </div>
+
+    <hr class="lv-line">
+
+    <!-- MIDDLE -->
+    <div class="lv-middle">
+      <div class="lv-col">
+        <h4>PAGES</h4>
+        <a href="#">Home</a>
+        <a href="#">Lender's portal</a>
+        <a href="#">About</a>
+        <a href="#">FAQ</a>
+        <a href="#">Contact</a>
+      </div>
+
+      <div class="lv-col">
+        <h4>LEGAL NOTICE</h4>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Commercial-Loan Brokerage Disclosure</a>
+      </div>
+    </div>
+
+    <hr class="lv-line">
+
+    <!-- COPYRIGHT -->
+    <p class="lv-copy">
+      Copyright © 2025 Lyvvora 17095937 Canada Inc. All rights reserved. / Tous droits réservés.
+    </p>
+
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.js"></script>
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script src="capital.js"></script>
+</body>
+</html>

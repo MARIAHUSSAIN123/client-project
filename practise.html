@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <script src="https://cdn.tailwindcss.com"></script>
+   <link rel="stylesheet" href="practice.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.css" rel="stylesheet" />
+   <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+
+
+
+
+
+    <title>practise</title>
+</head>
+<body>
+
+<!-- HERO SECTION -->
+
+
+ <!-- HERO SECTION -->
+<nav class="w-full bg-[#062A27] mt-0">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 h-16">
+
+    <!-- LEFT LOGO + DESKTOP MENU -->
+    <div class="flex items-center gap-6">
+
+      <!-- Logo -->
+      <img src="./assets/683dc6a2d457096fc98c2069_Logo (6).svg" class="h-9 w-auto" />
+
+      <!-- Desktop Menu -->
+      <ul class="hidden md:flex items-center space-x-6 text-white font-medium">
+
+        <li><a href="./index.html" class="hover:text-[#C3D5C3]">Home</a></li>
+        <li><a href="./about.html" class="hover:text-[#C3D5C3]">About</a></li>
+        <li><a href="./lender.html" class="hover:text-[#C3D5C3]">Lender’s portal</a></li>
+        <li><a href="contact.html" class="hover:text-[#C3D5C3]">Contact</a></li>
+
+        <!-- DESKTOP DROPDOWN -->
+       <!-- DESKTOP DROPDOWN -->
+<li class="relative">
+  <button id="desktopDropBtn"
+          class="flex items-center text-white hover:text-[#C3D5C3] transition">
+    Types of Funding
+    <svg class="w-4 h-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9 6 6 6-6"/>
+    </svg>
+  </button>
+
+  <!-- BIG CARD DROPDOWN -->
+  <div id="desktopDropMenu"
+       class="hidden absolute top-10 left-0 bg-white rounded-lg shadow-xl w-80 py-6 px-6 z-50">
+
+      <h3 class="text-gray-800 font-semibold text-sm tracking-wide mb-4">
+        TYPES OF FUNDING
+      </h3>
+
+      <ul class="space-y-3 text-gray-700">
+
+        <a href="./equipment.html"><li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Healthcare Equipment Financing
+        </li></a>
+
+        <a href="./practise.html"><li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Practice Expansion Loans
+        </li></a>
+
+        <a href="./capital.html"><li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Working Capital Solutions
+        </li></a>
+
+        <a href="./fund.css"><li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Practice Acquisition Funding
+        </li></a>
+
+      </ul>
+
+  </div>
+</li>
+
+
+      </ul>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="flex items-center gap-4">
+
+      <!-- Apply button (desktop) -->
+      <a href="#" class="hidden md:inline-block bg-[#064e3b] text-white px-5 py-2 rounded-full text-sm font-medium shadow-sm hover:bg-white hover:text-[#064e3b]">
+        Apply For Funding
+      </a>
+
+      <!-- Mobile Menu Button -->
+      <button id="menuBtn" class="md:hidden text-white text-3xl">☰</button>
+    </div>
+  </div>
+
+  <!-- MOBILE MENU -->
+  <div id="mobileMenu" class="hidden md:hidden bg-[#052825] px-6 py-4 text-white space-y-4">
+
+    <a href="#" class="block">Home</a>
+    <a href="#" class="block">About</a>
+    <a href="#" class="block">Lender’s portal</a>
+    <a href="#" class="block">Contact</a>
+
+    <!-- MOBILE DROPDOWN -->
+   <!-- MOBILE DROPDOWN -->
+<div>
+  <button id="mobileDropBtn" class="flex items-center">
+    Types of Funding
+    <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-width="2" d="m6 9 6 6 6-6" />
+    </svg>
+  </button>
+
+  <div id="mobileDropMenu"
+       class="hidden bg-white text-black rounded-lg shadow-lg w-full p-4 mt-3">
+
+      <h3 class="text-gray-800 font-semibold text-sm tracking-wide mb-4">
+        TYPES OF FUNDING
+      </h3>
+
+      <ul class="space-y-3 text-gray-700">
+
+        <li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Healthcare Equipment Financing
+        </li>
+
+        <li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Practice Expansion Loans
+        </li>
+
+        <li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Working Capital Solutions
+        </li>
+
+        <li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Practice Acquisition Funding
+        </li>
+
+      </ul>
+
+  </div>
+</div>
+
+
+    <a href="#" class="block bg-white text-[#052825] px-4 py-2 rounded-full text-sm font-semibold shadow-sm">
+      Apply For Funding
+    </a>
+
+  </div>
+</nav>
+<!-- FULL HERO TOP IMAGE -->
+<section data-aos="fade-up" class="relative w-full h-[600px] overflow-hidden bg-[#062A27]">
+  <img 
+    src="./assets/practice.png" 
+     class="absolute inset-0 w-full h-full object-cover" />
+  />
+ <div class="absolute right-0 bottom-0
+              w-full md:w-[50%] 
+              bg-[#0C241C]/75 backdrop-blur-sm
+              p-6 md:p-8          
+              text-white
+              h-auto">  
+ <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">
+    Practice Expansion Loans
+  </h1>
+
+  <!-- Subheading -->
+  <h2 class="text-lg md:text-xl lg:text-2xl font-semibold mb-6 opacity-90">
+    Grow your clinic with financing that fits your plans. Not the other way around.
+  </h2>
+
+  <!-- Paragraph -->
+  <p class="max-w-4xl text-sm md:text-base leading-relaxed opacity-90 mb-8">
+    Whether you’re adding rooms, opening a second location, hiring providers, 
+    or upgrading patient experience, we help women-owned healthcare practices 
+    get transparent funding options—without the runaround.
+  </p>
+
+  <!-- Button -->
+ <button class="bg-white text-black font-medium 
+               py-2.5 px-7 rounded-full 
+               shadow-md border border-black/10
+               text-sm md:text-base flex items-center gap-2
+               transition-all duration-300 ease-in-out
+               hover:bg-gray-100 hover:scale-[1.05] hover:shadow-xl">
+
+  <span class="transition-all duration-300 ease-in-out">
+    Get Equipment Funding Now
+  </span>
+
+  <span class="transition-all duration-300 ease-in-out transform group-hover:translate-x-1">
+    →
+  </span>
+
+</button>
+
+
+</section>
+
+
+<section data-aos="fade-up" class="w-full bg-[#F3F0EB] py-16 px-4">
+
+  <!-- Heading -->
+  <div class="max-w-4xl mx-auto text-center mb-10">
+    <h2 class="text-3xl md:text-4xl font-bold text-[#063027]">
+      What is a Practice Expansion Loan?
+    </h2>
+
+    <p class="text-gray-700 mt-4 text-base md:text-lg">
+      Financing designed for one-time growth projects (build-out, move, second site) or step-function
+      capacity increases (additional operatories, new service line). Funds can cover construction,
+      equipment, marketing launch, staffing, and working-capital runway until the expansion pays for itself.
+    </p>
+  </div>
+
+  <!-- Image Section (DITTO) -->
+<div class="max-w-5xl mx-auto flex justify-center">
+  <img src="./assets/finance.png"
+       class="w-[90%] md:w-[85%] rounded-lg shadow-md object-cover" />
+</div>
+
+</section>
+<div data-aos="fade-left" class="section-wrapper">
+
+    <h1 class="main-heading">Funding options we match (overview)</h1>
+
+    <ul class="list">
+        <li><b>Term Loan (unsecured or lightly secured)</b> > For renovations, build-outs, hiring, marketing. Predictable monthly payments.</li>
+
+        <li><b>Leasehold Improvement Financing</b> > Specifically for construction/renovation of leased spaces.</li>
+
+        <li><b>Equipment + Expansion Bundle</b> > Combine equipment financing with renovation and soft costs under one plan.</li>
+
+        <li><b>Line of Credit (LOC)</b> > Flexible draw for staged expenses or unforeseen costs during build-out.</li>
+
+        <li><b>Revenue-Based Financing (select lenders)</b> > Variable repayments tied to monthly revenues (useful during ramp-up).</li>
+
+        <li><b>SBA/BDC-Style Programs (where applicable)</b> > Longer terms, more paperwork—often best when timelines allow and you want lower payments.</li>
+    </ul>
+
+
+    <h1 data-aos="fade-up" class="main-heading" style="margin-top: 80px;">Documentation checklist</h1>
+
+    <ul class="list">
+        <li>Last 6–12 months business bank statements</li>
+
+        <li>Most recent YTD financials (P&amp;L, balance sheet) + prior year financials/tax return</li>
+
+        <li>Project budget (contractor quotes, equipment quotes, soft costs)</li>
+
+        <li>Expansion plan (timeline, hiring plan, marketing launch plan, revenue ramp assumptions)</li>
+
+        <li>Lease (if improvements) or LOI (if second location)</li>
+    </ul>
+
+    <p class="note">Don’t have everything? Start the application.<br>
+    Your advisor will guide you through gaps.</p>
+
+</div>
+
+
+
+<section data-aos="fade-right" class="section-wrapper">
+
+  <h2 class="main-heading">How to estimate affordability</h2>
+
+  <ul class="bullet-list">
+    <li>Target Debt Service Coverage Ratio (DSCR) ≥ 1.25x on steady-state cash flow</li>
+    <li>Add 10–15% contingency to your project budget</li>
+    <li>Assume ramp lag of 3–6 months before hitting target utilization</li>
+  </ul>
+
+  <p class="note-text">
+    It’s a quick napkin math. We’ll model this with you before you accept any offer.
+  </p>
+
+</section>
+
+
+<section data-aos="zoom-in" class="section-wrapper">
+
+  <h2 class="main-heading">How Lyvvora works</h2>
+
+  <ol class="number-list">
+    <li><strong>One Application, Your Story</strong><br>
+      Secure intake that captures financials and your clinical growth plan.</li>
+
+    <li><strong>Smart Matching</strong><br>
+      We match you with lenders who finance healthcare expansions—no generic offers. Financials and your clinical growth plan.</li>
+
+    <li><strong>Compare & Decide — One Application, Your Story</strong><br>
+      You get multiple offers, apples-to-apples. We highlight total cost, payment shape, and breakeven.</li>
+  </ol>
+
+</section>
+<section data-aos="fade-up" class="ranges-section">
+
+  <h2 class="ranges-heading">Typical ranges (guidance only)</h2>
+
+  <div class="ranges-container">
+
+    <!-- Box 1 -->
+    <div class="range-box">
+      <h3>Terms:<br>12 – 84 months</h3>
+      <p>(longer for certain programs)</p>
+    </div>
+
+    <!-- Box 2 -->
+    <div class="range-box">
+      <h3>Amounts:<br>$50,000 – $1,500,000+</h3>
+      <p>(Depends on project scope,<br>revenue, and history)</p>
+    </div>
+
+    <!-- Box 3 -->
+    <div class="range-box">
+      <h3>Repayments:<br>Weekly or Monthly</h3>
+      <p>Monthly (term loans/LOC),<br>
+      Weekly or Monthly (alt-lenders/RBF)</p>
+    </div>
+
+  </div>
+
+</section>
+
+<section data-aos="fade-right" class="faq-section fade-left">
+  <h2 class="faq-title">Frequently Asked Questions</h2>
+
+  <div class="faq-item fade-right">
+    <div class="faq-question">
+      <span>01 Is Lyvvora a lender or a bank?</span>
+      <span class="arrow">→</span>
+    </div>
+    <div class="faq-answer fade-up">
+      Lyvvora is a Lending-as-a-Service platform. We connect your clinic with multiple vetted lenders ready to fund businesses like yours.
+    </div>
+  </div>
+
+  <div class="faq-item fade-right">
+    <div class="faq-question">
+      <span>02 What do I need to apply?</span>
+      <span class="arrow">→</span>
+    </div>
+    <div class="faq-answer fade-up">
+      Basic clinic info and your monthly revenue data. You can connect bank/POS OR upload financial documents manually.
+    </div>
+  </div>
+
+  <div class="faq-item fade-right">
+    <div class="faq-question">
+      <span>03 What kinds of clinics do you work with?</span>
+      <span class="arrow">→</span>
+    </div>
+    <div class="faq-answer">
+      We support chiropractors, dental clinics, med spas, therapists & more — typically earning $15K+/month.
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">
+      <span>04 Does Lyvvora charge any fees?</span>
+      <span class="arrow">→</span>
+    </div>
+    <div class="faq-answer">
+      No upfront fees. Lyvvora earns when a match results in funding. You stay in control.
+    </div>
+  </div>
+</section>
+
+<section data-aos="fade-left" class="w-full py-20 px-6 text-[#0C241C] font-serif flex flex-col items-center">
+
+  <!-- Top Line -->
+  <div class="w-14 h-[2px] bg-[#0C241C] mb-4"></div>
+
+  <!-- Heading -->
+  <h1 class="text-3xl md:text-4xl font-bold mb-6 text-center">
+    Need more help?
+  </h1>
+
+  <!-- FAQ Link -->
+  <a href="#" class="underline text-sm md:text-base mb-4">
+    Check our FAQ page
+  </a>
+
+  <!-- Description -->
+  <p class="text-center max-w-2xl text-sm leading-relaxed opacity-90 mb-12">
+    Or send us your question about healthcare financing. We’ll respond with plain-English guidance <br />
+    so you can decide with confidence.
+  </p>
+
+  <!-- Contact Row -->
+  <div class="flex flex-col md:flex-row md:justify-between w-full max-w-4xl text-sm md:text-base">
+
+    <!-- Phone -->
+    <p class="mb-4 md:mb-0">
+      <span class="font-semibold">Phone:</span> &nbsp; (587) 439 - 8450
+    </p>
+
+    <!-- Email -->
+    <p>
+      <span class="font-semibold">Email:</span> &nbsp; saqeel@lyyvora.com
+    </p>
+
+  </div>
+
+</section>
+ <footer data-aos="fade-up" class="lv-footer">
+  <div class="lv-container">
+
+    <!-- TOP SECTION -->
+    <div class="lv-top">
+      <div class="lv-logo-block">
+        <h2 class="lv-logo">Lyvvora</h2>
+        <p class="lv-logo-text">
+          Where your clinic’s success drives<br>
+          better funding.
+        </p>
+      </div>
+
+      <div class="lv-top-links">
+        <a href="#">Early Access for Clinics ↗</a>
+        <a href="#">Contact sales executive ↗</a>
+      </div>
+    </div>
+
+    <hr class="lv-line">
+
+    <!-- MIDDLE -->
+    <div class="lv-middle">
+      <div class="lv-col">
+        <h4>PAGES</h4>
+        <a href="#">Home</a>
+        <a href="#">Lender's portal</a>
+        <a href="#">About</a>
+        <a href="#">FAQ</a>
+        <a href="#">Contact</a>
+      </div>
+
+      <div class="lv-col">
+        <h4>LEGAL NOTICE</h4>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Commercial-Loan Brokerage Disclosure</a>
+      </div>
+    </div>
+
+    <hr class="lv-line">
+
+    <!-- COPYRIGHT -->
+    <p class="lv-copy">
+      Copyright © 2025 Lyvvora 17095937 Canada Inc. All rights reserved. / Tous droits réservés.
+    </p>
+
+  </div>
+</footer>
+
+
+
+
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.js"></script>
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script src="practice.js"></script>
+</body>
+</html>

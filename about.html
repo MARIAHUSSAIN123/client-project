@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+  <title>Lyvora - About</title>
+<style>
+    body{
+    overflow-x: hidden;
+  }
+    .font-baskerville {
+        font-family: 'Libre Baskerville', serif;
+    }
+    .font-inter {
+        font-family: 'Inter', sans-serif;
+    }
+</style>
+</head>
+
+<body class="bg-white">
+
+  <!-- NAVBAR -->
+ <!-- NAVBAR -->
+<nav class="w-full bg-[#062A27] mt-0">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 h-16">
+
+    <!-- LEFT LOGO + DESKTOP MENU -->
+    <div class="flex items-center gap-6">
+
+      <!-- Logo -->
+      <img src="./assets/683dc6a2d457096fc98c2069_Logo (6).svg" class="h-9 w-auto" />
+
+      <!-- Desktop Menu -->
+      <ul class="hidden md:flex items-center space-x-6 text-white font-medium">
+
+        <li><a href="./index.html" class="hover:text-[#C3D5C3]">Home</a></li>
+        <li><a href="./about.html" class="hover:text-[#C3D5C3]">About</a></li>
+        <li><a href="./lender.html" class="hover:text-[#C3D5C3]">Lender’s portal</a></li>
+        <li><a href="contact.html" class="hover:text-[#C3D5C3]">Contact</a></li>
+
+        <!-- DESKTOP DROPDOWN -->
+       <!-- DESKTOP DROPDOWN -->
+<li class="relative">
+  <button id="desktopDropBtn"
+          class="flex items-center text-white hover:text-[#C3D5C3] transition">
+    Types of Funding
+    <svg class="w-4 h-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9 6 6 6-6"/>
+    </svg>
+  </button>
+
+  <!-- BIG CARD DROPDOWN -->
+  <div id="desktopDropMenu"
+       class="hidden absolute top-10 left-0 bg-white rounded-lg shadow-xl w-80 py-6 px-6 z-50">
+
+      <h3 class="text-gray-800 font-semibold text-sm tracking-wide mb-4">
+        TYPES OF FUNDING
+      </h3>
+
+      <ul class="space-y-3 text-gray-700">
+
+        <li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Healthcare Equipment Financing
+        </li>
+
+        <li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Practice Expansion Loans
+        </li>
+
+        <li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Working Capital Solutions
+        </li>
+
+        <li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Practice Acquisition Funding
+        </li>
+
+      </ul>
+
+  </div>
+</li>
+
+
+      </ul>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="flex items-center gap-4">
+
+      <!-- Apply button (desktop) -->
+      <a href="#" class="hidden md:inline-block bg-[#064e3b] text-white px-5 py-2 rounded-full text-sm font-medium shadow-sm hover:bg-white hover:text-[#064e3b]">
+        Apply For Funding
+      </a>
+
+      <!-- Mobile Menu Button -->
+      <button id="menuBtn" class="md:hidden text-white text-3xl">☰</button>
+    </div>
+  </div>
+
+  <!-- MOBILE MENU -->
+  <div id="mobileMenu" class="hidden md:hidden bg-[#052825] px-6 py-4 text-white space-y-4">
+
+    <a href="./index.html" class="block">Home</a>
+    <a href="./about.html" class="block">About</a>
+    <a href="./lender.html" class="block">Lender’s portal</a>
+    <a href="./contact.html" class="block">Contact</a>
+
+    <!-- MOBILE DROPDOWN -->
+   <!-- MOBILE DROPDOWN -->
+<div>
+  <button id="mobileDropBtn" class="flex items-center">
+    Types of Funding
+    <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-width="2" d="m6 9 6 6 6-6" />
+    </svg>
+  </button>
+
+  <div id="mobileDropMenu"
+       class="hidden bg-white text-black rounded-lg shadow-lg w-full p-4 mt-3">
+
+      <h3 class="text-gray-800 font-semibold text-sm tracking-wide mb-4">
+        TYPES OF FUNDING
+      </h3>
+
+      <ul class="space-y-3 text-gray-700">
+
+        <a href="./equipment.html"><li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Healthcare Equipment Financing
+        </li></a>
+
+        <a href="./practise.html"><li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Practice Expansion Loans
+        </li></a>
+
+        <a href="./capital.html"><li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Working Capital Solutions
+        </li></a>
+
+        <a href=""><li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Practice Acquisition Funding
+        </li></a>
+
+      </ul>
+
+  </div>
+</div>
+ <a href="#" class="block bg-white text-[#052825] px-4 py-2 rounded-full text-sm font-semibold shadow-sm">
+      Apply For Funding
+    </a>
+</div>
+</nav>
+
+
+
+
+<!-- GREEN HERO SECTION -->
+<section class="bg-[#112a26] w-full py-20">
+  <div class="max-w-4xl mx-auto px-6">
+
+    <h1 data-aos="fade-left"
+      class="text-white text-3xl sm:text-4xl md:text-5xl font-bold leading-snug">
+      The story behind our company
+    </h1>
+
+    <p data-aos="fade-left"
+      class="text-white mt-4 text-[15px] leading-7 opacity-90">
+      The story behind Lyvora starts with two all-too-common situations. 
+      A chiropractor running a successful practice needed $40,000 to expand but was told
+      by her bank to remortgage her home to qualify.  
+      Around the same time, an esthetician signed an expensive merchant cash advance
+      because he didn’t know safer, more flexible options existed.
+    </p>
+
+    <h3 data-aos="fade-left"
+      class="text-white mt-6 font-semibold text-lg md:text-xl">
+      Lyvora was created to change that
+    </h3>
+
+  </div>
+</section>
+
+
+  <!-- BLACK BOX + IMAGE SECTION -->
+ 
+<div class="relative w-[80%] h-[400px] mx-auto">
+
+    <!-- BG Image -->
+    <img src="./assets/CmfDpR.jpeg" 
+         class="absolute bottom-[65%] left-1/2 -translate-x-1/2 w-[200px] h-auto object-cover rounded-md">
+
+    <!-- Black Box -->
+    <div class="absolute top-[-12%] left-1/2 -translate-x-1/2 
+                w-[75%] h-[200px] bg-black/75 rounded-md">
+    </div>
+
+</div>
+
+<section class="w-[90%] md:w-[80%] mx-auto mt-10 md:mt-20">
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20">
+
+        <!-- LEFT -->
+        <div class="flex flex-col">
+            <div class="w-16 h-[3px] bg-[#112a26] mb-3"></div>
+
+            <h2 data-aos="fade-left"  class="text-[#112a26] text-3xl md:text-4xl font-semibold leading-tight">
+                What We Set Out to Fix
+            </h2>
+
+            <div data-aos="fade-left"  class="mt-6 space-y-4 text-[16px] md:text-[18px] leading-[1.8] text-[#1a1a1a]">
+                <p><strong>- Information Gap:</strong> Most independent healthcare owners don’t know who lends outside the big banks.</p>
+
+                <p><strong>- Process Pain:</strong> Paperwork and personal collateral turn “yes” into a six-week slog.</p>
+
+                <p><strong>- Lender Friction:</strong> Specialty lenders waste hours filtering cold leads that never close.</p>
+            </div>
+        </div>
+
+
+        <!-- RIGHT -->
+        <div class="flex flex-col">
+            <div class="w-16 h-[3px] bg-[#112a26] mb-3"></div>
+
+            <h2 data-aos="fade-right"  class="text-[#112a26] text-3xl md:text-4xl font-semibold leading-tight">
+                Our vision
+            </h2>
+
+            <div data-aos="fade-right"  class="mt-6 space-y-4 text-[16px] md:text-[18px] leading-[1.8] text-[#1a1a1a]">
+                <p>
+                    At Lyyvora, we believe independent women shouldn’t have to choose between their growth and their 
+                    financial security. Too often, great clinics face limited options, delayed approvals, personal guarantees,
+                    or aggressive funding terms despite having healthy revenue and loyal patients.
+                </p>
+
+                <p>
+                    We envision a funding experience that’s fast, fair, and built around the reality of modern clinical businesses.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<div class="w-full flex justify-center py-10">
+  <div class="w-[85%] bg-[#062e22] py-28 rounded-lg relative">
+    
+    <!-- Slider: wider than green box -->
+    <div class="absolute left-1/2 -translate-x-1/2 w-[120%] top-0">
+      <div id="slider" class="flex gap-5 overflow-hidden scroll-smooth">
+
+        <img src="assets/slider 1.jpg" class="w-80 h-60 object-cover rounded-lg">
+        <img src="assets/slider 2.jpg" class="w-80 h-60 object-cover rounded-lg">
+        <img src="assets/slider 3.jpg" class="w-80 h-60 object-cover rounded-lg">
+        <img src="assets/slider 4.jpg" class="w-80 h-60 object-cover rounded-lg">
+        <img src="assets/slider 5.jpg" class="w-80 h-60 object-cover rounded-lg">
+        <img src="assets/slider 6.jpg" class="w-80 h-60 object-cover rounded-lg">
+
+      </div>
+    </div>
+
+    <!-- Arrows (visible again) -->
+    <div class="flex justify-center gap-4 mt-52">
+      <button id="left" class="w-10 h-10 flex items-center justify-center bg-[#083b2c] text-white rounded-full text-xl">←</button>
+      <button id="right" class="w-10 h-10 flex items-center justify-center bg-[#083b2c] text-white rounded-full text-xl">→</button>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+   
+
+
+<!-- Testimonial Section -->
+<div class="w-full flex justify-center py-16 md:py-24 bg-[#062e22]">
+  <div class="w-[92%] md:w-[85%] grid grid-cols-1 md:grid-cols-2 gap-12">
+
+    <!-- LEFT SIDE TEXT -->
+    <div class="text-white">
+      <div class="h-[1.5px] w-[90px] bg-white mb-6 md:mb-8"></div>
+
+      <h2 data-aos="fade-up"  class="font-semibold text-[#fffff5] text-[22px] md:text-[25px] leading-[1.3] tracking-[-0.3px] max-w-[550px]">
+        We’re building a better system for the clinics that serve our communities 
+        and the capital providers who believe in their growth.
+      </h2>
+    </div>
+
+    <!-- RIGHT SIDE FOUNDER INFO -->
+    <div class="text-white flex flex-col">
+
+      <!-- Profile -->
+      <div class="flex items-center gap-4 mb-4">
+        <img src="assets/683b7efbe155978127ff4753_sharmeen.jpeg" class="w-14 h-14 rounded-full object-cover">
+        <div>
+          <h4 class="font-semibold text-lg">Sharmeen Aqeel</h4>
+          <p class="text-sm opacity-80 -mt-1 text-[#5e634a]">Founder</p>
+        </div>
+      </div>
+
+      <!-- Paragraphs -->
+      <p data-aos="fade-up"  class="text-white leading-relaxed mb-4">
+        Built with a human-centered mindset, Lyvora bridges the gap between 
+        clinics and capital through thoughtful technology and transparent workflows.
+        Clinics can connect and receive multiple, personalized funding offers.
+      </p>
+
+      <p data-aos="fade-up"  class="text-white leading-relaxed">
+        On the other side, lenders receive clean, verified borrower profiles 
+        that already meet their credit criteria—streamlining deal flow and 
+        improving underwriting efficiency from day one.
+      </p>
+
+    </div>
+
+  </div>
+</div>
+
+
+<section class="w-[80%] mx-auto py-20">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+        <div class="w-16 h-[2px] bg-[#0b3b2e] mx-auto mb-4"></div>
+        <h2 data-aos="fade-right"  class="text-[#0b3b2e] text-4xl font-semibold leading-relaxed font-baskerville ">
+            The values that drive <br> everything we do
+        </h2>
+    </div>
+
+   <!-- GRID -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+    <!-- CARD 1 -->
+    <div data-aos="fade-right" 
+        class="group border border-gray-200 p-8 shadow-sm hover:shadow-md transition hover:bg-[#112a26]">
+        
+        <h3 class="text-[#0b3b2e] group-hover:text-white text-3xl font-semibold mb-4 font-baskerville">01</h3>
+
+        <h4 class="text-[#0b3b2e] group-hover:text-white text-lg font-semibold mb-2 font-baskerville">Innovation</h4>
+
+        <p class="text-gray-700 group-hover:text-white text-[15px] leading-relaxed mb-6 font-inter">
+            We challenge outdated systems and design smarter, simpler ways for clinics and lenders to connect.
+        </p>
+
+        <div class="w-10 h-[2px] bg-[#0b3b2e] group-hover:bg-white"></div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div data-aos="fade-right" 
+        class="group border border-gray-200 p-8 shadow-sm hover:shadow-md transition hover:bg-[#112a26]">
+        
+        <h3 class="text-[#0b3b2e] group-hover:text-white text-3xl font-semibold mb-4 font-baskerville">02</h3>
+
+        <h4 class="text-[#0b3b2e] group-hover:text-white text-lg font-semibold mb-2 font-baskerville">Excellence</h4>
+
+        <p class="text-gray-700 group-hover:text-white text-[15px] leading-relaxed mb-6 font-inter">
+            Details matter. From the flow of a form to the structure of a loan, we aim to make every touchpoint clear,
+            helpful, and trustworthy.
+        </p>
+
+        <div class="w-10 h-[2px] bg-[#0b3b2e] group-hover:bg-white"></div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div data-aos="fade-right" 
+        class="group border border-gray-200 p-8 shadow-sm hover:shadow-md transition hover:bg-[#112a26]">
+
+        <h3 class="text-[#0b3b2e] group-hover:text-white text-3xl font-semibold mb-4 font-baskerville">03</h3>
+
+        <h4 class="text-[#0b3b2e] group-hover:text-white text-lg font-semibold mb-2 font-baskerville">Passion</h4>
+
+        <p class="text-gray-700 group-hover:text-white text-[15px] leading-relaxed mb-6 font-inter">
+            We care deeply about solving real problems for real people — especially those who've been overlooked by
+            traditional systems.
+        </p>
+
+        <div class="w-10 h-[2px] bg-[#0b3b2e] group-hover:bg-white"></div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div data-aos="fade-right" 
+        class="group border border-gray-200 p-8 shadow-sm hover:shadow-md transition hover:bg-[#112a26]">
+
+        <h3 class="text-[#0b3b2e] group-hover:text-white text-3xl font-semibold mb-4 font-baskerville">04</h3>
+
+        <h4 class="text-[#0b3b2e] group-hover:text-white text-lg font-semibold mb-2 font-baskerville">Accessibility</h4>
+
+        <p class="text-gray-700 group-hover:text-white text-[15px] leading-relaxed mb-6 font-inter">
+            Finance should be transparent, inclusive, and built around the needs of modern clinics —
+            not the other way around.
+        </p>
+
+        <div class="w-10 h-[2px] bg-[#0b3b2e] group-hover:bg-white"></div>
+    </div>
+
+    <!-- CARD 5 -->
+    <div data-aos="fade-right" 
+        class="group border border-gray-200 p-8 shadow-sm hover:shadow-md transition hover:bg-[#112a26]">
+
+        <h3 class="text-[#0b3b2e] group-hover:text-white text-3xl font-semibold mb-4 font-baskerville">05</h3>
+
+        <h4 class="text-[#0b3b2e] group-hover:text-white text-lg font-semibold mb-2 font-baskerville">Team work</h4>
+
+        <p class="text-gray-700 group-hover:text-white text-[15px] leading-relaxed mb-6 font-inter">
+            We listen, learn, and collaborate — with lenders, clinics, and each other — to design better outcomes
+            for all sides.
+        </p>
+
+        <div class="w-10 h-[2px] bg-[#0b3b2e] group-hover:bg-white"></div>
+    </div>
+
+    <!-- CARD 6 -->
+    <div data-aos="fade-right" 
+        class="group border border-gray-200 p-8 shadow-sm hover:shadow-md transition hover:bg-[#112a26]">
+
+        <h3 class="text-[#0b3b2e] group-hover:text-white text-3xl font-semibold mb-4 font-baskerville">06</h3>
+
+        <h4 class="text-[#0b3b2e] group-hover:text-white text-lg font-semibold mb-2 font-baskerville">Ownership</h4>
+
+        <p class="text-gray-700 group-hover:text-white text-[15px] leading-relaxed mb-6 font-inter">
+            We take responsibility not just for the product, but for the experience it creates. If it’s not clear,
+            fair, or helpful, we fix it.
+        </p>
+
+        <div class="w-10 h-[2px] bg-[#0b3b2e] group-hover:bg-white"></div>
+    </div>
+
+</div>
+
+<footer data-aos="fade-up" class="bg-[#033227] text-white px-6 md:px-12 lg:px-[120px] py-[90px] font-inter">
+
+    <!-- TOP SECTION -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+        <!-- Logo + Text -->
+        <div>
+            <img src="./assets/683dc6a2d457096fc98c2069_Logo (6).svg" class="h-10 mb-5">
+            <p class="text-[15px] leading-[1.6]">
+                Where your clinic’s success drives better funding.
+            </p>
+        </div>
+
+        <!-- Early Access Block -->
+        <div>
+            <div data-aos="fade-right" class="flex items-center gap-2 mb-2">
+                <h3 class="font-baskerville text-[18px]">Early Access for Clinics</h3>
+                <span class="text-[18px] relative -top-[2px]">↗</span>
+            </div>
+            <div class="w-[150px] h-[2px] bg-white"></div>
+        </div>
+
+        <!-- Contact Sales Block -->
+        <div>
+            <div data-aos="fade-right" class="flex items-center gap-2 mb-2">
+                <h3 class="font-baskerville text-[18px]">Contact sales executive</h3>
+                <span class="text-[18px] relative -top-[2px]">↗</span>
+            </div>
+            <div class="w-[150px] h-[2px] bg-white"></div>
+        </div>
+    </div>
+
+    <!-- Divider -->
+    <div data-aos="fade-right" class="w-full h-[1px] bg-[#5f7d75] my-16"></div>
+
+    <!-- BOTTOM SECTION -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+
+        <!-- Pages -->
+        <div>
+            <h4 data-aos="fade-right" class="font-baskerville text-[13px] tracking-[2px] mb-7 opacity-90">
+                PAGES
+            </h4>
+            <ul class="space-y-3 text-[14px]">
+                <li>Home</li>
+                <li>Lender's portal</li>
+                <li>About</li>
+                <li>FAQ</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+
+        <!-- Legal Notice -->
+        <div>
+            <h4 data-aos="fade-right" class="font-baskerville text-[13px] tracking-[2px] mb-7 opacity-90">
+                LEGAL NOTICE
+            </h4>
+            <ul data-aos="fade-right" class="space-y-3 text-[14px]">
+                <li>Terms & Conditions</li>
+                <li>Privacy Policy</li>
+                <li>Commercial-Loan Brokerage Disclosure</li>
+            </ul>
+        </div>
+
+    </div>
+
+</footer>
+
+<style>
+    .font-baskerville { font-family: 'Libre Baskerville', serif; }
+    .font-inter { font-family: 'Inter', sans-serif; }
+</style>
+
+
+
+
+ <script src="about.js"></script>
+ <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.js"></script>
+ <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+<script>
+  AOS.init({
+    duration: 800,
+    once: true
+  });
+</script>
+
+</body>
+</html>

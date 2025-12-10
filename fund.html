@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <script src="https://cdn.tailwindcss.com"></script>
+   <link rel="stylesheet" href="fund.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+   <link href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.css" rel="stylesheet" />
+   <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+
+
+
+
+
+    <title>fund</title>
+</head>
+<body>
+
+<!-- HERO SECTION -->
+
+
+ <!-- HERO SECTION -->
+<nav data-aos="fade-up" class="w-full bg-[#062A27] mt-0">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 h-16">
+
+    <!-- LEFT LOGO + DESKTOP MENU -->
+    <div class="flex items-center gap-6">
+
+      <!-- Logo -->
+      <img src="./assets/683dc6a2d457096fc98c2069_Logo (6).svg" class="h-9 w-auto" />
+
+      <!-- Desktop Menu -->
+      <ul class="hidden md:flex items-center space-x-6 text-white font-medium">
+
+        <li><a href="./index.html" class="hover:text-[#C3D5C3]">Home</a></li>
+        <li><a href="./about.html" class="hover:text-[#C3D5C3]">About</a></li>
+        <li><a href="./lender.html" class="hover:text-[#C3D5C3]">Lender’s portal</a></li>
+        <li><a href="contact.html" class="hover:text-[#C3D5C3]">Contact</a></li>
+
+        <!-- DESKTOP DROPDOWN -->
+       <!-- DESKTOP DROPDOWN -->
+<li class="relative">
+  <button id="desktopDropBtn"
+          class="flex items-center text-white hover:text-[#C3D5C3] transition">
+    Types of Funding
+    <svg class="w-4 h-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9 6 6 6-6"/>
+    </svg>
+  </button>
+
+  <!-- BIG CARD DROPDOWN -->
+  <div id="desktopDropMenu"
+       class="hidden absolute top-10 left-0 bg-white rounded-lg shadow-xl w-80 py-6 px-6 z-50">
+
+      <h3 class="text-gray-800 font-semibold text-sm tracking-wide mb-4">
+        TYPES OF FUNDING
+      </h3>
+
+      <ul class="space-y-3 text-gray-700">
+
+       <a href="./equipment.html"> <li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Healthcare Equipment Financing
+        </li></a>
+
+        <a href="./practise.html"><li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Practice Expansion Loans
+        </li></a>
+
+        <a href="./capital.html"><li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Working Capital Solutions</a>
+        </li>
+
+        <a href="./fund.html"><li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Practice Acquisition Funding
+        </li></a>
+
+      </ul>
+
+  </div>
+</li>
+
+
+      </ul>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="flex items-center gap-4">
+
+      <!-- Apply button (desktop) -->
+      <a href="#" class="hidden md:inline-block bg-[#064e3b] text-white px-5 py-2 rounded-full text-sm font-medium shadow-sm hover:bg-white hover:text-[#064e3b]">
+        Apply For Funding
+      </a>
+
+      <!-- Mobile Menu Button -->
+      <button id="menuBtn" class="md:hidden text-white text-3xl">☰</button>
+    </div>
+  </div>
+
+  <!-- MOBILE MENU -->
+  <div id="mobileMenu" class="hidden md:hidden bg-[#052825] px-6 py-4 text-white space-y-4">
+
+    <a href="#" class="block">Home</a>
+    <a href="#" class="block">About</a>
+    <a href="#" class="block">Lender’s portal</a>
+    <a href="#" class="block">Contact</a>
+
+    <!-- MOBILE DROPDOWN -->
+   <!-- MOBILE DROPDOWN -->
+<div>
+  <button id="mobileDropBtn" class="flex items-center">
+    Types of Funding
+    <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-width="2" d="m6 9 6 6 6-6" />
+    </svg>
+  </button>
+
+  <div id="mobileDropMenu"
+       class="hidden bg-white text-black rounded-lg shadow-lg w-full p-4 mt-3">
+
+      <h3 class="text-gray-800 font-semibold text-sm tracking-wide mb-4">
+        TYPES OF FUNDING
+      </h3>
+
+      <ul class="space-y-3 text-gray-700">
+
+        <li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Healthcare Equipment Financing
+        </li>
+
+        <li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Practice Expansion Loans
+        </li>
+
+        <li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Working Capital Solutions
+        </li>
+
+        <li class="hover:bg-gray-100 px-3 py-2 rounded-md cursor-pointer">
+          Practice Acquisition Funding
+        </li>
+
+      </ul>
+
+  </div>
+</div>
+
+
+    <a href="#" class="block bg-white text-[#052825] px-4 py-2 rounded-full text-sm font-semibold shadow-sm">
+      Apply For Funding
+    </a>
+
+  </div>
+</nav>
+<section data-aos="fade-left" class="relative w-full h-[600px] overflow-hidden bg-[#062A27]">
+
+  <!-- Background Image (NO COLOR CHANGE) -->
+  <img src="./assets/fund.jpeg"
+       class="absolute inset-0 w-full h-full object-cover" />
+
+  <!-- RIGHT-BOTTOM GREEN CONTENT BOX -->
+  <div class="absolute right-0 bottom-0
+              w-full md:w-[50%] 
+              bg-[#0C241C]/75 backdrop-blur-sm
+              p-6 md:p-8          
+              text-white
+              h-auto">              <!-- HEIGHT auto -->
+
+
+    <h1 class="text-4xl lg:text-5xl font-bold leading-tight">
+      Practice Acquisition <br />
+      Funding | Secure Your <br />
+      Healthcare Practice <br />
+      Purchase with Lyyvora
+    </h1>
+
+    <p class="mt-6 text-xl font-semibold text-[#cccccc]">
+      Buy a clinic with confidence. Transparent offers,
+      one simple application.
+    </p>
+
+    <p class="mt-4 text-base leading-tight opacity-90">
+    Are you ready to take the next step in your healthcare career by acquiring an established practice? Practice acquisition funding provides the financial foundation you need to purchase medical, dental, veterinary, or other healthcare practices. Our comprehensive financing solutions are designed specifically for healthcare professionals looking to expand their careers through practice ownership.
+    </p>
+
+    <button class="group bg-white text-black font-medium  mt-4
+               py-2.5 px-7 rounded-full 
+               shadow-md border border-black/10
+               text-sm md:text-base flex items-center gap-2
+               transition-all duration-300
+               hover:bg-gray-100 hover:scale-[1.03] hover:shadow-lg">
+
+  <span class="transition-all duration-300 group-hover:translate-x-1">
+    Apply now
+  </span>
+
+  <span class="transition-all duration-300 group-hover:translate-x-1">
+    →
+  </span>
+
+</button>
+
+  </div>
+
+</section>
+
+
+
+
+
+<section data-aos="fade-right" class="w-full bg-[#f5f4f1] py-20">
+
+  <div class="max-w-5xl mx-auto px-6">
+
+    <!-- Top Green Line -->
+    <div class="w-24 h-[3px] bg-[#0b4f41] mb-6"></div>
+
+    <!-- Heading -->
+    <h2 class="text-4xl font-bold text-[#0b4f41] mb-6">
+      What is Practice Acquisition Funding?
+    </h2>
+
+    <!-- Paragraph -->
+    <p class="text-[#333] leading-relaxed mb-10">
+      Practice acquisition funding is specialized financing designed to help healthcare professionals purchase 
+      existing medical practices. Unlike traditional business loans, these funding solutions understand the 
+      unique needs of healthcare acquisitions, including equipment valuation, patient base assessment, and 
+      industry-specific cash flow patterns.
+    </p>
+
+    <!-- Subheading -->
+    <p class="font-semibold text-[#333] mb-4">
+      Key Features of Practice Acquisition Loans:
+    </p>
+
+    <!-- Bullet Points -->
+    <ol class="list-decimal ml-6 space-y-2 text-[#0b4f41] font-medium">
+      <li>Competitive interest rates tailored for healthcare professionals</li>
+      <li>Flexible loan terms ranging from 5 to 25 years</li>
+      <li>High loan-to-value ratios up to 100% of practice value</li>
+      <li>Quick approval process with industry expertise</li>
+      <li>Comprehensive financing covering practice value, equipment, and working capital</li>
+    </ol>
+
+  </div>
+</section>
+
+
+
+
+<section data-aos="fade-down" class="w-full bg-[#f5f4f1] py-20">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Top Green Line -->
+    <div class="w-24 h-[3px] bg-[#0b4f41] mb-6"></div>
+
+    <!-- Main Heading -->
+    <h2 class="text-4xl font-bold text-[#434343] mb-6">
+      Types of Healthcare Practices We Fund
+    </h2>
+
+    <!-- Intro Paragraph -->
+    <p class="text-[#145022] leading-relaxed mb-10">
+      The scope of practice acquisition funding extends across virtually all healthcare specialties.
+    </p>
+
+    <!-- Section 1 -->
+    <h3 class="text-2xl font-bold text-[#0b4f41] mb-3">
+      Medical Practice Acquisition
+    </h3>
+
+    <p class="text-[#333] leading-relaxed mb-4">
+      In the medical field, we finance acquisitions of many physician practices: specialty medical practices,
+      multi-physician group practices, urgent care centers, and specialized fields like dermatology, oncology,
+      cardiology, and orthopedic practices. Each type of medical practice has unique valuation considerations,
+      from the equipment intensity to ancillary service opportunities.
+    </p>
+
+    <ul class="list-disc ml-6 space-y-2 text-[#333] font-medium mb-10">
+      <li>Primary care physician practices</li>
+      <li>Specialty medical practices</li>
+      <li>Multi-physician group practices</li>
+      <li>Urgent care centers</li>
+      <li>Dermatology practices</li>
+      <li>Cardiology practices</li>
+      <li>Orthopedic practices</li>
+    </ul>
+
+    <!-- Section 2 -->
+    <h3 class="text-2xl font-bold text-[#0b4f41] mb-3">
+      Dental Practice Acquisition
+    </h3>
+
+    <p class="text-[#333] leading-relaxed mb-4">
+      Dental practices acquisition opportunities range across major categories, encompassing general dentistry
+      practices, dental specialty practices, multi-location dental groups, and surgery practices. The valuation
+      considerations vary based on patient base, practice location, and equipment footprint.
+    </p>
+
+    <ul class="list-disc ml-6 space-y-2 text-[#333] font-medium mb-10">
+      <li>General dentistry practices</li>
+      <li>Multi-location dental groups</li>
+      <li>Oral surgery centers</li>
+      <li>Endodontic practices</li>
+      <li>Orthodontic practices</li>
+      <li>Cosmetic dentistry practices</li>
+    </ul>
+
+    <!-- Section 3 -->
+    <h3 class="text-2xl font-bold text-[#0b4f41] mb-3">
+      Med Spa and Other Healthcare Practice Acquisitions
+    </h3>
+
+    <p class="text-[#333] leading-relaxed mb-4">
+      The medical spa and aesthetic sector represents one of the fastest-growing areas in healthcare acquisitions,
+      driven by increasing consumer demand for cosmetic treatments and wellness services. We also fund veterinary,
+      physical therapy, chiropractic, optometry, pharmacy, and mental health practice acquisitions.
+    </p>
+
+    <ul class="list-disc ml-6 space-y-2 text-[#333] font-medium mb-10">
+      <li>Medical spa practices</li>
+      <li>Chiropractic practices</li>
+      <li>Optometry practices</li>
+      <li>Physical therapy practices</li>
+      <li>Veterinary clinics</li>
+      <li>Pharmacy practices</li>
+      <li>Mental health practices</li>
+    </ul>
+
+  </div>
+</section>
+<section data-aos="zoom-in" class="w-full bg-[#f5f4f1] py-20">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+
+    <!-- Green Line -->
+    <div class="w-24 h-[3px] bg-[#0b4f41] mx-auto mb-6"></div>
+
+    <!-- Heading -->
+    <h2 class="text-4xl font-bold text-[#0b4f41] mb-14">
+      What You Can Finance
+    </h2>
+
+    <!-- 3 Columns -->
+    <div data-aos="fade-up" class="grid grid-cols-1 md:grid-cols-3 gap-12">
+
+      <!-- Box 1 -->
+      <div data-aos="fade-up" class="flex flex-col items-center">
+        <h3 class="text-xl font-semibold text-[#0b4f41] leading-tight mb-4">
+          Goodwill & Patient<br>Base
+        </h3>
+
+        <img src="./assets/patient.svg" class="w-14 mb-4" alt=""> 
+
+        <p class="text-[#333] text-sm leading-relaxed max-w-xs">
+          Paying for the established brand, charts, and reputation.
+        </p>
+      </div>
+
+      <!-- Box 2 -->
+      <div data-aos="fade-up" class="flex flex-col items-center">
+        <h3 class="text-xl font-semibold text-[#0b4f41] leading-tight mb-4">
+          Equipment &<br>Leaseholds
+        </h3>
+
+        <img src="./assets/chair.svg" class="w-14 mb-4" alt=""> 
+
+        <p class="text-[#333] text-sm leading-relaxed max-w-xs">
+          Dental chairs, med spa devices, or EMR upgrades.
+        </p>
+      </div>
+
+      <!-- Box 3 -->
+      <div data-aos="fade-up" class="flex flex-col items-center">
+        <h3 class="text-xl font-semibold text-[#0b4f41] leading-tight mb-4">
+          Working Capital<br>for other usage
+        </h3>
+
+        <img src="./assets/working capital.svg" class="w-14 mb-4" alt="">
+
+        <p class="text-[#333] text-sm leading-relaxed max-w-xs">
+          Staff retention, payroll, and marketing during the transition.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<section data-aos="fade-up" class="w-full bg-[#f5f4f1] py-20">
+  <div class="max-w-5xl mx-auto px-6">
+
+    <!-- Top Small Green Line -->
+    <div class="w-20 h-[3px] bg-[#0b4f41] mb-6"></div>
+
+    <!-- Heading -->
+    <h2 class="text-4xl font-bold text-[#434343] leading-snug mb-8">
+      What Makes Lyyvora's Practice Acquisition Funding<br>
+      Different?
+    </h2>
+
+    <!-- Paragraphs -->
+    <p data-aos="fade-up" class="text-[#145022] leading-relaxed mb-6">
+      Lyyvora’s practice acquisition funding revolutionizes healthcare lending by using your clinic’s real data and understanding your unique story, not just credit scores. 
+      Unlike traditional banks that require extensive collateral and have inflexible approval criteria, we partner with healthcare businesses to understand revenue cycles, 
+      common funding needs for expansion, and growth potential based on actual practice performance.
+    </p>
+
+    <p data-aos="fade-up" class="text-[#145022] leading-relaxed mb-6">
+      Our data-driven approach recognizes that many successful healthcare practices, particularly women-owned clinics, don’t have traditional assets to pledge but have strong 
+      patient bases and proven revenue streams. We provide fast decisions and funding typically within 2–5 business days, eliminating the months-long approval processes that 
+      plague traditional healthcare lending.
+    </p>
+
+    <p data-aos="fade-up" class="text-[#145022] leading-relaxed mb-8">
+      The financing covers not just the practice purchase price, but also associated costs such as working capital for the transition period, equipment upgrades, and minor 
+      renovations needed to customize the practice to your vision. Key advantages include competitive rates based on practice performance rather than just personal credit, 
+      flexible terms that align with healthcare revenue cycles, rapid approval processes designed for busy practitioners, and comprehensive support throughout the acquisition 
+      journey.
+    </p>
+
+    <!-- Sub Heading -->
+    <h3 data-aos="fade-up" class="text-2xl font-semibold text-[#064E3b] mb-4">
+      Why Clinics Choose Lyyvora
+    </h3>
+
+    <!-- Bullet List -->
+    <ul class="list-disc pl-6 text-[#434343] leading-relaxed space-y-2">
+      <li><span class="text-[#064E3b]">Women-first lens:</span> Lenders who recognize the repayment strength of women-led clinics.</li>
+      <li><span class="text-[#064E3b]">Story + numbers:</span> We package your clinical performance and transition plan—not just credit scores.</li>
+      <li><span class="text-[#064E3b]">Right-sized debt:</span> We help structure goodwill vs. equipment vs. working capital to keep cash flow healthy.</li>
+      <li><span class="text-[#064E3b]">One application, many offers:</span> Save weeks. Compare terms side-by-side.</li>
+      <li><span class="text-[#064E3b]">No MCA traps:</span> We exclude products that can choke your cash flow.</li>
+    </ul>
+
+  </div>
+</section>
+<section data-aos="fade-right" class="w-full bg-white py-20">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12">
+
+    <!-- Left Image -->
+    <div>
+      <img src="assets/benefits.jpg" alt="Practice Image" class="w-full h-[550px] object-cover rounded-md">
+    </div>
+
+    <!-- Right Content -->
+    <div>
+
+      <!-- Green Line -->
+      <div class="w-20 h-[3px] bg-[#0b4f41] mb-6"></div>
+
+      <!-- Heading -->
+      <h2 class="text-4xl font-bold text-[#064E3b] mb-10 leading-snug">
+        Benefits of Practice <br> Acquisition Funding
+      </h2>
+
+      <!-- 3 Column Content -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+
+        <!-- Column 1 -->
+        <div>
+          <h3 class="text-xl font-bold text-[#064E3b] mb-4">Immediate Practice Ownership</h3>
+          <ul class="list-disc pl-6 space-y-0 text-[#064E3b]">
+            <li>Skip the startup phase and begin with established patient base</li>
+            <li>Proven revenue streams from day one</li>
+            <li>Existing staff and systems already in place</li>
+            <li>Established referral networks</li>
+          </ul>
+        </div>
+
+        <!-- Column 2 -->
+        <div>
+          <h3 class="text-xl font-bold text-[#064E3b] mb-4">Financial Advantages</h3>
+          <ul class="list-disc pl-6 space-y-0 text-[#064E3b]">
+            <li>Tax benefits of practice ownership</li>
+            <li>Equity building through practice ownership</li>
+            <li>Income potential from established practice</li>
+            <li>Asset appreciation over time</li>
+          </ul>
+        </div>
+
+        <!-- Column 3 (Full Width on Mobile) -->
+        <div class="md:col-span-2">
+          <h3 class="text-xl font-bold text-[#064E3b] mb-4">Professional Growth</h3>
+          <ul class="list-disc pl-6 space-y-0 text-[#064E3b]">
+            <li>Clinical autonomy and decision-making control</li>
+            <li>Practice management experience</li>
+            <li>Community impact and reputation building</li>
+            <li>Legacy creation opportunities</li>
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+<section data-aos="fade-left" class="w-full bg-[#f5f3ee] py-20">
+  <div class="max-w-5xl mx-auto px-6">
+
+    <!-- Green Line -->
+    <div class="w-24 h-[3px] bg-[#0b4f41] mb-6"></div>
+
+    <!-- Heading -->
+    <h2 class="text-5xl font-bold text-[#0b4f41] mb-6 leading-tight">
+      What Lenders Look For
+    </h2>
+
+    <!-- Sub text -->
+    <p class="text-[#2a2a2a] text-lg mb-12">
+      When you apply for acquisition financing, lenders typically consider:
+    </p>
+
+    <!-- Numbered List -->
+    <ol class="pl-6 space-y-0 text-[#2a2a2a] list-decimal">
+
+      <li class="leading-relaxed">
+        <span class="font-bold text-[#0b4f41]">Deal structure:</span>
+        <div class="pl-1 mt-1">
+          is the purchase price fair, with goodwill and assets allocated properly?
+        </div>
+      </li>
+
+      <li class="leading-relaxed">
+        <span class="font-bold text-[#0b4f41]">Cash flow:</span>
+        <div class="pl-1 mt-1">
+          will revenues comfortably cover loan payments after expenses?
+        </div>
+      </li>
+
+      <li class="leading-relaxed">
+        <span class="font-bold text-[#0b4f41]">Retention plan:</span>
+        <div class="pl-1 mt-1">
+          how will you keep staff, patients, and referral sources in place?
+        </div>
+      </li>
+
+      <li class="leading-relaxed">
+        <span class="font-bold text-[#0b4f41]">Key Takeaways for Your Practice:</span>
+        <div class="pl-1 mt-1">
+          do you have the credentials and transition plan to succeed?
+        </div>
+      </li>
+
+    </ol>
+
+  </div>
+</section>
+<section data-aos="fade-left" class="w-full bg-[#f5f3ee] py-16">
+  <div class="max-w-5xl mx-auto px-6">
+
+    <!-- Heading -->
+    <h2 class="text-center text-3xl font-semibold text-[#0b4f41] mb-6">
+      Key Takeaways
+    </h2>
+
+    <!-- Description -->
+    <p class="text-[#2a2a2a] text-lg mb-6 leading-relaxed">
+      Buying a healthcare practice is a major investment, but the right financing structure makes the transition smoother. 
+      Here’s what to remember:
+    </p>
+
+    <!-- Bullet List -->
+    <ul class="list-disc pl-6 space-y-4 text-[#2a2a2a] leading-relaxed">
+
+      <li>
+        <span class="font-semibold text-[#0b4f41]">Healthcare-focused financing matters.</span> 
+        Lenders familiar with clinics understand patient retention, insurance delays, and equipment ROI.
+      </li>
+
+      <li>
+        <span class="font-semibold text-[#0b4f41]">Funding covers more than the purchase price.</span> 
+        Goodwill, equipment, leaseholds, and working capital can all be financed.
+      </li>
+
+      <li>
+        <span class="font-semibold text-[#0b4f41]">Structured loans keep cash flow healthy.</span> 
+        Combining term loans, equipment loans, and working capital lines spreads costs wisely.
+      </li>
+
+      <li>
+        <span class="font-medium text-[#0b4f41]">Seller financing is common.</span> 
+        Notes and buyouts help reduce your upfront cash requirement and align incentives.
+      </li>
+
+      <li>
+        <span class="font-semibold text-[#0b4f41]">You don’t need to navigate alone.</span> 
+        Platforms like Lyyvora connect you with multiple lenders who already fund healthcare acquisitions.
+      </li>
+
+    </ul>
+
+  </div>
+</section>
+
+
+<section data-aos="fade-left" class="faq-section fade-left">
+  <h2 class="faq-title">Frequently Asked Questions</h2>
+
+  <div class="faq-item fade-right">
+    <div class="faq-question">
+      <span>01 Is Lyvvora a lender or a bank?</span>
+      <span class="arrow">→</span>
+    </div>
+    <div class="faq-answer fade-up">
+      Lyvvora is a Lending-as-a-Service platform. We connect your clinic with multiple vetted lenders ready to fund businesses like yours.
+    </div>
+  </div>
+
+  <div class="faq-item fade-right">
+    <div class="faq-question">
+      <span>02 What do I need to apply?</span>
+      <span class="arrow">→</span>
+    </div>
+    <div class="faq-answer fade-up">
+      Basic clinic info and your monthly revenue data. You can connect bank/POS OR upload financial documents manually.
+    </div>
+  </div>
+
+  <div class="faq-item fade-right">
+    <div class="faq-question">
+      <span>03 What kinds of clinics do you work with?</span>
+      <span class="arrow">→</span>
+    </div>
+    <div class="faq-answer">
+      We support chiropractors, dental clinics, med spas, therapists & more — typically earning $15K+/month.
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">
+      <span>04 Does Lyvvora charge any fees?</span>
+      <span class="arrow">→</span>
+    </div>
+    <div class="faq-answer">
+      No upfront fees. Lyvvora earns when a match results in funding. You stay in control.
+    </div>
+  </div>
+</section>
+
+<section data-aos="fade-up" class="w-full py-20 px-6 text-[#0C241C] font-serif flex flex-col items-center">
+
+  <!-- Top Line -->
+  <div class="w-14 h-[2px] bg-[#0C241C] mb-4"></div>
+
+  <!-- Heading -->
+  <h1 class="text-3xl md:text-4xl font-bold mb-6 text-center">
+    Need more help?
+  </h1>
+
+  <!-- FAQ Link -->
+  <a href="#" class="underline text-sm md:text-base mb-4">
+    Check our FAQ page
+  </a>
+
+  <!-- Description -->
+  <p class="text-center max-w-2xl text-sm leading-relaxed opacity-90 mb-12">
+    Or send us your question about healthcare financing. We’ll respond with plain-English guidance <br />
+    so you can decide with confidence.
+  </p>
+
+  <!-- Contact Row -->
+  <div class="flex flex-col md:flex-row md:justify-between w-full max-w-4xl text-sm md:text-base">
+
+    <!-- Phone -->
+    <p class="mb-4 md:mb-0">
+      <span class="font-semibold">Phone:</span> &nbsp; (587) 439 - 8450
+    </p>
+
+    <!-- Email -->
+    <p>
+      <span class="font-semibold">Email:</span> &nbsp; saqeel@lyyvora.com
+    </p>
+
+  </div>
+
+</section>
+ <footer data-aos="fade-up" class="lv-footer">
+  <div class="lv-container">
+
+    <!-- TOP SECTION -->
+    <div class="lv-top">
+      <div class="lv-logo-block">
+        <h2 class="lv-logo">Lyvvora</h2>
+        <p class="lv-logo-text">
+          Where your clinic’s success drives<br>
+          better funding.
+        </p>
+      </div>
+
+      <div class="lv-top-links">
+        <a href="#">Early Access for Clinics ↗</a>
+        <a href="#">Contact sales executive ↗</a>
+      </div>
+    </div>
+
+    <hr class="lv-line">
+
+    <!-- MIDDLE -->
+    <div class="lv-middle">
+      <div class="lv-col">
+        <h4>PAGES</h4>
+        <a href="#">Home</a>
+        <a href="#">Lender's portal</a>
+        <a href="#">About</a>
+        <a href="#">FAQ</a>
+        <a href="#">Contact</a>
+      </div>
+
+      <div class="lv-col">
+        <h4>LEGAL NOTICE</h4>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Commercial-Loan Brokerage Disclosure</a>
+      </div>
+    </div>
+
+    <hr class="lv-line">
+
+    <!-- COPYRIGHT -->
+    <p class="lv-copy">
+      Copyright © 2025 Lyvvora 17095937 Canada Inc. All rights reserved. / Tous droits réservés.
+    </p>
+
+  </div>
+</footer>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.js"></script>
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script src="fund.js"></script>
+</body>
+</html>
